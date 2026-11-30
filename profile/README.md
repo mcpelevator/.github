@@ -7,8 +7,8 @@
 | Button | Destination | Step out here to… |
 | :---: | --- | --- |
 | `03` | [Machine room](https://github.com/mcpelevator/mcpelevator) | Run your own elevator and manage servers, roles, and scoped tokens. |
-| `02` | [Plugin exchange](https://github.com/mcpelevator/plugin-registry) | Browse reviewed releases or visit the [first-party collection](https://github.com/mcpelevator/official-plugins). |
-| `01` | [Workshop](https://github.com/mcpelevator/plugin-template) | Start a plugin from the template and see how the [example publisher](https://github.com/mcpelevator/plugin-client-recipe) fits together. |
+| `02` | [Plugin exchange](https://github.com/mcpelevator/plugin-registry) | Browse reviewed YAML plugins or visit the [first-party collection](https://github.com/mcpelevator/official-plugins). |
+| `01` | [Workshop](https://github.com/mcpelevator/plugin-template) | Start a plugin from the template and see how the [example publisher](https://github.com/mcpelevator/plugin-client-recipe) defines a plugin in one YAML file. |
 
 <details>
 <summary>🔘 Press every button</summary>
